@@ -1,0 +1,19 @@
+# Build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+*.tsbuildinfo
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Env & local DB
+.env
+.env.local
+*.log
+*.mv.db
+*.trace.db
